@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Vampire, your day shift starts Monday at 8 a.m.: buy this sunscreen, it's cheaper than explaining the fangs to HR."
+ENTRY = "Vampire, your day shift starts Monday at 8 a.m.: buy this sunscreen, it's cheaper than explaining the fangs in the Monday standup."
 
 
 def main():
